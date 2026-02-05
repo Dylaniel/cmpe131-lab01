@@ -1,0 +1,10 @@
+Branches are a very useful tool in software development. The main line is meant to act as a more 
+stable and complete form, whereas the branches are ongoing work that is not ready to be integrated 
+into the final structure. This creates a separation between the last complete state, and ongoing 
+fixes/additions.
+
+First it allows for multiple people to be working on different things in the same 
+project, without interfering with each other. If one breaks something in the project it does not 
+interfere with the other group or the main line. Additionally the project is only going to get 
+bigger and bigger, more separations and distinctions allows for better organisation and better 
+understanding of the project.
